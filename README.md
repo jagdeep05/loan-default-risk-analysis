@@ -84,7 +84,6 @@ jupyter notebook Loan_Default_Risk_Analysis.ipynb
 
 ---
 
-## Resume Bullets (ATS-Optimised)
 > Conducted end-to-end loan default risk analysis on 614 applicant records using SQL and Python (Pandas, Matplotlib, Seaborn), identifying 5 key default risk drivers including credit history, education, income band, property area, and employment type.
 
 > Wrote complex SQL queries to segment loan applicants by rejection rate across 6 dimensions — credit history, education, property area, income group, employment type, and loan amount band — identifying that poor credit history applicants had a 79.5% rejection rate vs 36.5% for good credit.
